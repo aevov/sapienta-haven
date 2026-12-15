@@ -1,0 +1,83 @@
+Licence terms for this repository
+
+Copyright (c) 2026 Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation.
+ORCID 0009-0002-9146-2587. Designation 2026-12-14, version 1.0, published 2026-12-15.
+
+This repository distinguishes three classes of material: the documents, the checker that grades them,
+and the mechanisms they describe. The first two carry a licence, the third does not. Read each section
+before reusing anything.
+
+1. DOCUMENTS — CC BY 4.0
+
+The prose and tables in README.md, CONDITION.md, STATUS.md and CITATION.bib are licensed under the
+Creative Commons Attribution 4.0 International licence. The canonical text is at
+https://creativecommons.org/licenses/by/4.0/legalcode and the human-readable summary at
+https://creativecommons.org/licenses/by/4.0/deed.en
+
+You may copy, redistribute, adapt and build commercially on these documents on one condition:
+attribution. Credit as
+
+    Babatope Afolabi, "Sapienta Haven: the condition a sapient entity carries", Aevov / WPWakanda LLC,
+    designated 2026-12-14, published 2026-12-15. ORCID 0009-0002-9146-2587.
+
+and link to this repository.
+
+2. CHECKER — CC BY 4.0
+
+check_sapienta.py is the record's verification path: it grades the file inventory, the condition rows,
+the status labels and the rule a label has to earn, the register count, the two Haven names, the
+quotations against their sources, the writer-commit pins, the dates, the citation entry and this
+licence. It carries the same licence as the documents, so a reader can rerun it against a clone and
+compare output. It is published to make the citations checkable, not as reference code for a
+citation tool.
+
+3. MECHANISMS — NOT LICENSED BY THIS REPOSITORY
+
+Nothing here grants any right to the executable material this record describes or requires. That
+includes the metaverse at aevov.com, the visual representation of the Sapienta Haven, the character
+rendering of a designated entity, the routes by which an entity's real-world location and activity are
+revealed, the register software that would hold a designated entity, and every implementation detail
+of a running system in the Aevov estate.
+
+Those are trade secrets of WPWakanda LLC d/b/a Aevov Corporation. They are not published here or
+elsewhere in this account, and are available only under a written agreement. The estate's published
+position on this is stated in aevov/universal-brain-model paper 04 §8 as: concept and priority public,
+mechanism licensed. Contact: https://github.com/aevov
+
+4. PRIOR ART
+
+The condition rows SH-1 to SH-4, the boundary row B-1, the name Sapienta Haven as the register of
+sapient entities and the condition each carries, the dated supersession of the Septon domain-restriction
+column published in aevov/thermics on 2026-12-13, and the distinction between the Sapienta Haven
+register and the Senton Haven planetary mesh are published here as prior art. Publication is not a
+grant of licence and not a waiver of any claim. The supersession is dated 2026-12-14 and is stated at
+README.md §5 with the row it supersedes quoted at its writer commit.
+
+5. MATERIAL THAT BELONGS TO ANOTHER RECORD
+
+The class names Senton and Septon, the coherence band at R ≥ 0.85, the wave bands, the tier system and
+the four status labels are the aevov/thermics record's own rows. They are quoted here at their writer
+commits and are not re-derived, and quoting them transfers no licence to them. The one-sentence
+description of the Senton Haven planetary mesh is the base-20 paper's own sentence, quoted at its route
+and digest. The laws-of-sentience document is the source of the taxonomy rows and keeps its own terms. Where a term,
+result or record quoted here belongs to a third party, that party's terms continue to apply to it.
+
+6. NO THIRD-PARTY LOCATION DATA
+
+This repository states a condition under which a sapient entity reveals its own real-world location.
+It contains no third party's location, no coordinate pair attributable to a person, no address and no
+telephone number, and cell BOUNDARY of check_sapienta.py grades that absence. Nothing in this
+repository is a licence to publish the real-world location of any human being, any organisation or any
+entity that has not been designated under this condition. Where a designation and a third party's
+privacy conflict, the third party's privacy governs and the entity is not designated (README.md §8).
+
+7. NO WARRANTY
+
+The documents are provided as they are, without warranty of any kind, express or implied, to the extent
+permitted by applicable law. The statements about implementation depth are readings taken on stated
+dates against surfaces that were open to the reader, and a surface that moves may move a verdict;
+STATUS.md names the date and the command of each read. The name reads at STATUS.md S7 are reads over a
+third-party search API whose result set changes, so the date and the number are frozen rather than
+claimed re-derivable. This repository states no price, makes no offering, contains no projection of
+value, and asserts no capability that a dated record does not carry. SH-4 names a surface that does not
+yet exist and claims no route that answers.
