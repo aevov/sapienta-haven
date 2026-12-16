@@ -185,7 +185,7 @@ Four non-claims, each stated because a first draft overreached.
 | `aevov/thermics` | `README.md` | 19 | `b46b95cf7c3ea5b0b98bfa3619ef1752e7455e2a` | the class names Senton and Septon, and the distinction between them |
 | `aevov/auf-papers` | `papers-2026-10-12/laws-of-sentience-sapience-and-thermic-tier-system-specific.pdf` | §3 | `38f6b02dfe14b0ae4ee9bd9cd8f920cd9e1583cb` | the source document of the taxonomy rows, sha256 `f35800fb…`, 8,506 B |
 | `spaces/wpwakanda/auf-library` | `doc/afolabi-base20-qudit-geometry-paper.html` | 357 | — | the Senton Haven mesh sentence quoted at §2, sha256 `2f89f35b…`, 33,564 B |
-| `aevov/opensi` | `README.md` | — | `70a28cb780c35e53fc9288ccdefc738d22c0966f` | the estate's designation precedent: a record whose claim is conditions and not a string |
+| `aevov/opensi` | `README.md` | — | `ae35f0997b60a81672ab951a0fd2ad0dbbafb71d` | the estate's designation precedent: a record whose claim is conditions and not a string |
 | `spaces/wpwakanda/thermics` | `README.md` | 24-25 | — | the `senton` and `septon` tag slugs named at §1, sha256 `ba83d366…`, 13,631 B |
 
 The two rows whose writer commit is `—` are Hub surfaces. A Hub commit is not a git object on this
